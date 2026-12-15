@@ -157,7 +157,7 @@ const ABS = { // AthleanX 7-minute ab routines
 
 const DAYNAMES=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 // Modes hidden from the picker (code kept). To bring one back, delete it from this list (old default was mode="daily").
-const HIDDEN_MODES = ["daily","full"];
+const HIDDEN_MODES = ["full"];
 let mode="split", day=(new Date()).getDay(), segs=[], idx=-1, running=false, segStart=0, remaining=0, raf=null, wakeLock=null;
 let pick={split:"A", atg:"core", abs:"A"}; // selected chip per tab
 // A plan is groups of items run in order; prep/sw are the get-ready and side-switch seconds for that tab.
